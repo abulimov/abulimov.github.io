@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>2026 is my year of Warhammer 40,000 | Alexander Bulimov: Production Engineer and Scale Modeller</title>
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/fonts.css" />
+    <style>
+.bg{color:#4c4f69;background-color:#eff1f5}.chroma{color:#4c4f69;background-color:#eff1f5;-webkit-text-size-adjust:none}.chroma .x{color:#4c4f69}.chroma .err{color:#d20f39}.chroma .cl{color:#4c4f69}.chroma .lnlinks{outline:none;text-decoration:none;color:inherit}.chroma .lntd{vertical-align:top;padding:0;margin:0;border:0}.chroma .lntable{border-spacing:0;padding:0;margin:0;border:0}.chroma .hl{background-color:#bcc0cc}.chroma .lnt{white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#8c8fa1}.chroma .ln{white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#8c8fa1}.chroma .line{display:flex}.chroma .k{color:#8839ef}.chroma .kc{color:#fe640b}.chroma .kd{color:#d20f39}.chroma .kn{color:#179299}.chroma .kp{color:#8839ef}.chroma .kr{color:#8839ef}.chroma .kt{color:#d20f39}.chroma .na{color:#1e66f5}.chroma .nc{color:#df8e1d}.chroma .no{color:#df8e1d}.chroma .nd{color:#1e66f5;font-weight:700}.chroma .ni{color:#179299}.chroma .ne{color:#fe640b}.chroma .nl{color:#04a5e5}.chroma .nn{color:#fe640b}.chroma .nx{color:#4c4f69}.chroma .py{color:#fe640b}.chroma .nt{color:#8839ef}.chroma .nb{color:#04a5e5}.chroma .bp{color:#04a5e5}.chroma .nv{color:#dc8a78}.chroma .vc{color:#dc8a78}.chroma .vg{color:#dc8a78}.chroma .vi{color:#dc8a78}.chroma .vm{color:#dc8a78}.chroma .nf{color:#1e66f5}.chroma .fm{color:#1e66f5}.chroma .ld{color:#4c4f69}.chroma .s{color:#40a02b}.chroma .sa{color:#d20f39}.chroma .sb{color:#40a02b}.chroma .sc{color:#40a02b}.chroma .dl{color:#1e66f5}.chroma .sd{color:#9ca0b0}.chroma .s2{color:#40a02b}.chroma .se{color:#1e66f5}.chroma .sh{color:#9ca0b0}.chroma .si{color:#40a02b}.chroma .sx{color:#40a02b}.chroma .sr{color:#179299}.chroma .s1{color:#40a02b}.chroma .ss{color:#40a02b}.chroma .m{color:#fe640b}.chroma .mb{color:#fe640b}.chroma .mf{color:#fe640b}.chroma .mh{color:#fe640b}.chroma .mi{color:#fe640b}.chroma .il{color:#fe640b}.chroma .mo{color:#fe640b}.chroma .o{color:#04a5e5;font-weight:700}.chroma .ow{color:#04a5e5;font-weight:700}.chroma .or{color:#04a5e5;font-weight:700}.chroma .c{color:#9ca0b0;font-style:italic}.chroma .ch{color:#acb0be;font-style:italic}.chroma .cm{color:#9ca0b0;font-style:italic}.chroma .c1{color:#9ca0b0;font-style:italic}.chroma .cs{color:#9ca0b0;font-style:italic}.chroma .cp{color:#9ca0b0;font-style:italic}.chroma .cpf{color:#9ca0b0;font-weight:700;font-style:italic}.chroma .gd{color:#d20f39;background-color:#ccd0da}.chroma .ge{font-style:italic}.chroma .gr{color:#d20f39}.chroma .gh{color:#fe640b;font-weight:700}.chroma .gi{color:#40a02b;background-color:#ccd0da}.chroma .go{color:#4c4f69}.chroma .gp{color:#4c4f69}.chroma .gs{font-weight:700}.chroma .gu{color:#fe640b;font-weight:700}.chroma .gt{color:#d20f39}.chroma .gl{text-decoration:underline}
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: white;
+  }
+  html, img, video, iframe {
+    filter: invert(1);
+  }
+   
+  pre.chroma {
+    background: none;
+    filter: invert(1);
+  }
+   
+  .bg{color:#cdd6f4;background-color:#1e1e2e}.chroma{color:#cdd6f4;background-color:#1e1e2e;-webkit-text-size-adjust:none}.chroma .x{color:#cdd6f4}.chroma .err{color:#f38ba8}.chroma .cl{color:#cdd6f4}.chroma .lnlinks{outline:none;text-decoration:none;color:inherit}.chroma .lntd{vertical-align:top;padding:0;margin:0;border:0}.chroma .lntable{border-spacing:0;padding:0;margin:0;border:0}.chroma .hl{background-color:#45475a}.chroma .lnt{white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f849c}.chroma .ln{white-space:pre;-webkit-user-select:none;user-select:none;margin-right:.4em;padding:0 .4em;color:#7f849c}.chroma .line{display:flex}.chroma .k{color:#cba6f7}.chroma .kc{color:#fab387}.chroma .kd{color:#f38ba8}.chroma .kn{color:#94e2d5}.chroma .kp{color:#cba6f7}.chroma .kr{color:#cba6f7}.chroma .kt{color:#f38ba8}.chroma .na{color:#89b4fa}.chroma .nc{color:#f9e2af}.chroma .no{color:#f9e2af}.chroma .nd{color:#89b4fa;font-weight:700}.chroma .ni{color:#94e2d5}.chroma .ne{color:#fab387}.chroma .nl{color:#89dceb}.chroma .nn{color:#fab387}.chroma .nx{color:#cdd6f4}.chroma .py{color:#fab387}.chroma .nt{color:#cba6f7}.chroma .nb{color:#89dceb}.chroma .bp{color:#89dceb}.chroma .nv{color:#f5e0dc}.chroma .vc{color:#f5e0dc}.chroma .vg{color:#f5e0dc}.chroma .vi{color:#f5e0dc}.chroma .vm{color:#f5e0dc}.chroma .nf{color:#89b4fa}.chroma .fm{color:#89b4fa}.chroma .ld{color:#cdd6f4}.chroma .s{color:#a6e3a1}.chroma .sa{color:#f38ba8}.chroma .sb{color:#a6e3a1}.chroma .sc{color:#a6e3a1}.chroma .dl{color:#89b4fa}.chroma .sd{color:#6c7086}.chroma .s2{color:#a6e3a1}.chroma .se{color:#89b4fa}.chroma .sh{color:#6c7086}.chroma .si{color:#a6e3a1}.chroma .sx{color:#a6e3a1}.chroma .sr{color:#94e2d5}.chroma .s1{color:#a6e3a1}.chroma .ss{color:#a6e3a1}.chroma .m{color:#fab387}.chroma .mb{color:#fab387}.chroma .mf{color:#fab387}.chroma .mh{color:#fab387}.chroma .mi{color:#fab387}.chroma .il{color:#fab387}.chroma .mo{color:#fab387}.chroma .o{color:#89dceb;font-weight:700}.chroma .ow{color:#89dceb;font-weight:700}.chroma .or{color:#89dceb;font-weight:700}.chroma .c{color:#6c7086;font-style:italic}.chroma .ch{color:#585b70;font-style:italic}.chroma .cm{color:#6c7086;font-style:italic}.chroma .c1{color:#6c7086;font-style:italic}.chroma .cs{color:#6c7086;font-style:italic}.chroma .cp{color:#6c7086;font-style:italic}.chroma .cpf{color:#6c7086;font-weight:700;font-style:italic}.chroma .gd{color:#f38ba8;background-color:#313244}.chroma .ge{font-style:italic}.chroma .gr{color:#f38ba8}.chroma .gh{color:#fab387;font-weight:700}.chroma .gi{color:#a6e3a1;background-color:#313244}.chroma .go{color:#cdd6f4}.chroma .gp{color:#cdd6f4}.chroma .gs{font-weight:700}.chroma .gu{color:#fab387;font-weight:700}.chroma .gt{color:#f38ba8}.chroma .gl{text-decoration:underline}
+}
+</style>
+
+  </head>
+
+  <body>
+    <nav>
+    <ul class="menu">
+      
+      <li><a href="/">Blog</a></li>
+      
+      <li><a href="https://models.bulimov.me">Scale Models</a></li>
+      
+      <li><a href="/etc/">Etc</a></li>
+      
+      <li><a href="/search/">Search</a></li>
+      
+      <li><a href="/about/">About Me</a></li>
+      
+    </ul>
+    <hr/>
+    </nav>
+
+<div class="article-meta">
+<h1><span class="title">2026 is my year of Warhammer 40,000</span></h1>
+
+<h2 class="date">2026/12/26</h2>
+<i>Estimated reading time: 6 minutes</i>
+</div>
+
+
+<div class="table-of-contents">
+    <aside class="toc">
+        <details>
+        <summary>Table of contents</summary>
+            <nav id="TableOfContents">
+  <ul>
+    <li><a href="#ancient-history">Ancient history</a></li>
+    <li><a href="#the-gateway-drug---warhammer-40000-rogue-trader-crpg">The gateway drug - Warhammer 40,000: Rogue Trader CRPG</a></li>
+    <li><a href="#more-wh40k">More WH40K</a></li>
+    <li><a href="#a-great-setting">A great setting</a></li>
+    <li><a href="#conclusion">Conclusion</a></li>
+  </ul>
+</nav>
+        </details>
+    </aside>
+    </div>
+
+<main data-pagefind-body>
+<h2 id="ancient-history">Ancient history</h2>
+<p>I learned about Warhammer 40,000 thanks to the <em>Dawn of War</em> video game, back in ~2004.</p>
+<p>But there were no Warhammer shops in the country I lived in then, and the novels were rarely (and badly) translated.</p>
+<p>In any case, I didn&rsquo;t realize that the excellent game was set in a massive, amazingly developed universe.</p>
+<p>Over the years, every now and then I&rsquo;d see an interesting looking scale model of a clearly fictional vehicle, and learn that it came from Warhammer 40,000.</p>
+<p>But again, there were no shops where I lived, no media presence.</p>
+<p>I remember I was so enamored with the look of Dreadnoughts that I tried to 3D-print one in ~2016, when I got access to the printer at work.</p>
+<p>I kept having a curious look at the universe every now and then, but it felt too big, too intimidating, too hard to get into.</p>
+<p>Plus you know, the tagline &ldquo;In the grim darkness of the far future, there is only war&rdquo; made me think that it was all just ‘bolter porn’ type of books - military fiction focusing on combat and big guts firing massive guns - something I was not at all interested in. Little did I know how diverse the literary universe is!</p>
+<p>Anyway, it wasn&rsquo;t until 2026 that I began my immersion into this imaginary world.</p>
+<h2 id="the-gateway-drug---warhammer-40000-rogue-trader-crpg">The gateway drug - Warhammer 40,000: Rogue Trader CRPG</h2>
+<p>For me it all started with the <em>Rogue Trader</em> CRPG by Owlcat.</p>
+<p>I gave it a try on my Xbox Series S when the game hit Game Pass, with zero expectations.
+Honestly, I thought I would bounce right off - a complex 100+ hour CRPG, in an unfamiliar universe.</p>
+<p>Instead, I got hooked right away, thanks to the excellent writing, and the fascinating world of WH40K.</p>
+<p>I played for about 7 hours on Game Pass, bought the game on Steam, played for another 13 hours, and then put the game on pause to read the <em>Eisenhorn Trilogy</em> by Dan Abnett - most often recommended as a gateway book into the literary WH40K universe.</p>
+<p>I then continued my immersion by playing <em>Space Marine 1 &amp; 2</em> and <em>Boltgun</em> video games - to actually see what ‘bolter porn’ feels like. And I have to admit - it&rsquo;s fun.</p>
+<p>At that point I felt prepared enough to continue with the Rogue Trader CRPG.</p>
+<p>It took me around 100 hours to finish the game with two DLCs, and I&rsquo;m happy to report that it became my game of the decade.</p>
+<p>After dabbling in WH40K I wanted to learn a bit about the backstory of the setting, so I read the first three books of Horus Heresy (WH30K).</p>
+<p>I felt like this gave me a good enough understanding of what happened before, although I plan to read more of course.</p>
+<p>Still, I wanted more WH40K!</p>
+<h2 id="more-wh40k">More WH40K</h2>
+<p>After finishing Rogue Trader, I wanted to try something more akin to the actual tabletop Warhammer game, so I started playing <em>Battlesector</em> and <em>Mechanicus</em> - both excellent tactical games, quite different from one another.</p>
+<p>I didn&rsquo;t stop there - I went to the local Warhammer shop here in Dublin.
+And by the way the shop is excellent, all people working there are just awesome and very welcoming.</p>
+<p>There I realized my decade-old wish, and bought a Dreadnought model.</p>
+<p>I started building and painting it right away, although I quickly realized that I should have started with a smaller mini.</p>
+<p>Anyway, it&rsquo;s nearly complete now, and I bought more minis to paint.</p>
+<p>While playing the video games and painting my mini, I continued to read books. And since I&rsquo;m new to all this, I kept exploring different things.</p>
+<p>The universe is so massive and so rich that it allows for all kinds of books to be successful in this setting.</p>
+<p>I read <em>Bloodlines</em> (a noir detective story), <em>The Lords of Silence</em> (a poetic and poignant depiction of the forces of Chaos)
+and <em>Ciaphas Cain: The Anthology</em> (a funny and clever take on the ‘hero’ trope).</p>
+<p>I also started reading the massive illustrated <em>Warhammer 40,000: The Ultimate Guide</em> book, since I feel like I barely dipped my toes into this world.</p>
+<p>If I add it up, this year <strong>I played six WH40K video games</strong>:</p>
+<ul>
+<li>Rogue Trader</li>
+<li>Space Marine</li>
+<li>Space Marine 2</li>
+<li>Boltgun</li>
+<li>Battlesector</li>
+<li>Mechanicus</li>
+</ul>
+<p>And <strong>read nine books</strong>:</p>
+<ul>
+<li>Eisenhorn:
+<ul>
+<li>Xenos</li>
+<li>Malleus</li>
+<li>Hereticus</li>
+</ul>
+</li>
+<li>Bloodlines</li>
+<li>Lords of Silence</li>
+<li>Ciaphas Cain: The Anthology</li>
+<li>Horus Heresy:
+<ul>
+<li>Horus Rising</li>
+<li>False Gods</li>
+<li>Galaxy in Flames</li>
+</ul>
+</li>
+</ul>
+<p>And I&rsquo;m loving it!</p>
+<p>Actually, I just started reading another book.</p>
+<h2 id="a-great-setting">A great setting</h2>
+<p>It is such a rich setting, and while it is indeed grim and dark, it is also absurd, satirical, and hilarious.
+A perfect combo, very similar in this regard to <em>Fallout</em> - my other favourite setting.</p>
+<p>It also spans three of my main hobbies - <a href="/reviews/books/">reading</a>, <a href="/reviews/video-games/">video games</a>, and <a href="https://models.bulimov.me">models</a>. </p>
+<p>And there is so much stuff in this universe - just the books number in hundreds!</p>
+<p>Plus it is really diverse - from cosmic horror to epic space battles, from noir detective stories to funny action pieces, from gritty military prose to philosophical character-driven dramas and political thrillers. </p>
+<p>All in an extremely detailed, fascinating setting, allowing for so many interesting scenarios.</p>
+<p>Of course it is not some Booker or Pulitzer level of literature, and that is fine by me. </p>
+<p>Between <a href="/reviews/books/">reading</a> the actual classics, the Nebula/Hugo winners, and the maritime history books, I do enjoy those pulp sci-fi WH40K books a great deal. </p>
+<h2 id="conclusion">Conclusion</h2>
+<p>In short, I&rsquo;m delighted to have finally discovered the universe of Warhammer 40,000. I think it is worth it for any sci-fi nerd to give it at least a try.</p>
+<p>Case in point: my experience with <em>Star Wars</em>.</p>
+<p>When and where I grew up, those movies were not especially popular, at least not in my social bubble. </p>
+<p>So I only watched them in my mid-thirties, and my motivation to do it was to get familiar with this huge slice of mass media. </p>
+<p>I didn&rsquo;t love them, but I saw the appeal of the <em>Star Wars</em> universe.
+This in turn allowed me to enjoy all the memes, references, and the wonderful video games set there, such as <em>Jedi Survivor</em>, <em>Jedi Fallen Order</em>, and <em>Outlaws</em>.</p>
+<p>My point is - <strong>even if you don&rsquo;t fall in love with the grimdark universe of WH40K,
+getting familiar with it makes the many excellent games set there far more enjoyable.</strong></p>
+<p>I personally already had so much fun with it, and I know I will have even more with all the books, minis, and upcoming games.</p>
+
+</main>
+
+
+<p class="terms">
+<b>Tags:</b>
+
+  <a href="//bulimov.me/tags/wh40k/">WH40K</a>
+
+  <a href="//bulimov.me/tags/warhammer-40000/">Warhammer 40,000</a>
+
+  <a href="//bulimov.me/tags/video-games/">Video Games</a>
+
+  <a href="//bulimov.me/tags/books/">Books</a>
+
+  <a href="//bulimov.me/tags/scale-models/">Scale Models</a>
+
+
+</p>
+<p class="terms">
+
+<b>Categories:</b>
+
+  <a href="//bulimov.me/categories/personal/">Personal</a>
+
+
+</p>
+
+
+
+
+  <footer>
+  
+  
+  <hr/>
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/"><img src="https://i.creativecommons.org/l/by-sa/4.0/80x15.png" alt="License: CC BY-SA 4.0"></a> © <a href="http://bulimov.me">Alexander Bulimov</a> 2013 &ndash; 2026 | <a href="https://github.com/abulimov">Github</a>
+  
+  </footer>
+  </body>
+</html>
+

@@ -10,9 +10,44 @@
 		
 		
 		
-			<lastBuildDate>Mon, 26 Oct 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="//bulimov.me/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Books</title>
+				<link>//bulimov.me/tags/books/</link>
+				<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>//bulimov.me/tags/books/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Scale Models</title>
+				<link>//bulimov.me/tags/scale-models/</link>
+				<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>//bulimov.me/tags/scale-models/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Video Games</title>
+				<link>//bulimov.me/tags/video-games/</link>
+				<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>//bulimov.me/tags/video-games/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Warhammer 40,000</title>
+				<link>//bulimov.me/tags/warhammer-40000/</link>
+				<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>//bulimov.me/tags/warhammer-40000/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>WH40K</title>
+				<link>//bulimov.me/tags/wh40k/</link>
+				<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>//bulimov.me/tags/wh40k/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Blog</title>
 				<link>//bulimov.me/tags/blog/</link>
@@ -46,13 +81,6 @@
 				<link>//bulimov.me/tags/rog-ally/</link>
 				<pubDate>Sun, 11 Oct 2026 00:00:00 +0000</pubDate>
 				<guid>//bulimov.me/tags/rog-ally/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Video Games</title>
-				<link>//bulimov.me/tags/video-games/</link>
-				<pubDate>Sun, 11 Oct 2026 00:00:00 +0000</pubDate>
-				<guid>//bulimov.me/tags/video-games/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -95,13 +123,6 @@
 				<link>//bulimov.me/tags/mermaid/</link>
 				<pubDate>Thu, 18 Sep 2025 00:00:00 +0000</pubDate>
 				<guid>//bulimov.me/tags/mermaid/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Books</title>
-				<link>//bulimov.me/tags/books/</link>
-				<pubDate>Sun, 07 Sep 2025 00:00:00 +0000</pubDate>
-				<guid>//bulimov.me/tags/books/</guid>
 				<description></description>
 			</item>
 			<item>

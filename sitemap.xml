@@ -2,28 +2,46 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>//bulimov.me/tags/blog/</loc>
-    <lastmod>2026-10-26T00:00:00+00:00</lastmod>
+    <loc>//bulimov.me/post/2026/12/26/year-of-wh40k/</loc>
+    <lastmod>2026-12-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//bulimov.me/tags/books/</loc>
+    <lastmod>2026-12-26T00:00:00+00:00</lastmod>
   </url><url>
     <loc>//bulimov.me/categories/</loc>
-    <lastmod>2026-10-26T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-26T00:00:00+00:00</lastmod>
   </url><url>
     <loc>//bulimov.me/</loc>
+    <lastmod>2026-12-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//bulimov.me/categories/personal/</loc>
+    <lastmod>2026-12-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//bulimov.me/post/</loc>
+    <lastmod>2026-12-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//bulimov.me/tags/scale-models/</loc>
+    <lastmod>2026-12-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//bulimov.me/tags/</loc>
+    <lastmod>2026-12-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//bulimov.me/tags/video-games/</loc>
+    <lastmod>2026-12-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//bulimov.me/tags/warhammer-40000/</loc>
+    <lastmod>2026-12-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//bulimov.me/tags/wh40k/</loc>
+    <lastmod>2026-12-26T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>//bulimov.me/tags/blog/</loc>
     <lastmod>2026-10-26T00:00:00+00:00</lastmod>
   </url><url>
     <loc>//bulimov.me/tags/hugo/</loc>
     <lastmod>2026-10-26T00:00:00+00:00</lastmod>
   </url><url>
     <loc>//bulimov.me/post/2026/10/26/blog-nice-things/</loc>
-    <lastmod>2026-10-26T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>//bulimov.me/categories/personal/</loc>
-    <lastmod>2026-10-26T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>//bulimov.me/post/</loc>
-    <lastmod>2026-10-26T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>//bulimov.me/tags/</loc>
     <lastmod>2026-10-26T00:00:00+00:00</lastmod>
   </url><url>
     <loc>//bulimov.me/post/2026/10/24/added-search/</loc>
@@ -36,9 +54,6 @@
     <lastmod>2026-10-11T00:00:00+00:00</lastmod>
   </url><url>
     <loc>//bulimov.me/tags/rog-ally/</loc>
-    <lastmod>2026-10-11T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>//bulimov.me/tags/video-games/</loc>
     <lastmod>2026-10-11T00:00:00+00:00</lastmod>
   </url><url>
     <loc>//bulimov.me/post/2026/10/11/switch-to-handheld-pc/</loc>
@@ -73,9 +88,6 @@
   </url><url>
     <loc>//bulimov.me/tags/mermaid/</loc>
     <lastmod>2025-09-18T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>//bulimov.me/tags/books/</loc>
-    <lastmod>2025-09-07T00:00:00+00:00</lastmod>
   </url><url>
     <loc>//bulimov.me/tags/music/</loc>
     <lastmod>2025-09-07T00:00:00+00:00</lastmod>
