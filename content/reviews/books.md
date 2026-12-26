@@ -21,6 +21,7 @@ Reviews per year: [2026](#2026), [2025](#2025), [2024](#2024), [2023](#2023), [2
 
 | Name | Score |
 |------|-------|
+| Tim Severin - The Brendan Voyage | 10 |
 | Валериан Альбанов - На Юг, к Земле Франца-Иосифа | 10 |
 | Angus Konstam - British Motor Gun Boat 1939-45 | 9 |
 | Angus Konstam - British Motor Torpedo Boat 1939-45 | 9 |
@@ -36,16 +37,20 @@ Reviews per year: [2026](#2026), [2025](#2025), [2024](#2024), [2023](#2023), [2
 | William Barr - Tragedies and Triumph in the North: Russian Exploration of the Arctic 1910-1915 | 9 |
 | Beau Riffenburgh - A Tragedy of Errors: The Saga of the Disastrous Jeannette Expedition | 8 |
 | Ben Counter - Galaxy In Flames | 8 |
+| Chris Wraight - The Lords of Silence  | 8 |
 | Dan Abnett - Horus Rising | 8 |
 | Dan Abnett - Maleus (Eisenhorn #2) | 8 |
+| Finbar Dwyer - Life In Medieval Ireland | 8 |
 | Martin Kelly and David Griffiths - Coastal Motor Boats: Thornycroft and the Origins of Fast Attack Craft | 8 |
 | Michael English - Sailing the Irish Famine Tall Ship Jeanie Johnston | 8 |
 | Nikki Girvan - To Save Every One: 200 Years of RNLI courage | 8 |
+| Sandy Mitchell - Ciaphas Cain: The Anthology | 8 |
 | Walter Miller - A Canticle for Leibowitz | 8 |
 | Dan Abnett - Xenos (Eisenhorn #1) | 7 |
 | Gordon Williamson - German E-boats 1939-45 | 7 |
 | Graham McNeill - False Gods | 7 |
 | Helen Doe - One Crew: The RNLI's Official 200-Year History | 7 |
+| Howard Clarke, Sarah Dent, Ruth Johnson - Dublin: The Making of a Medieval City | 7 |
 | Howard Clarke, Sheila Dooley, Ruth Johnson - Dublin and the Viking World | 7 |
 | Frank Herbert - Dune | 6 |
 | Tom McCluskie - The Rise and Fall of Harland and Wolff | 6 |
