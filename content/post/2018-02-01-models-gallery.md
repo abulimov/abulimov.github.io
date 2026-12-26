@@ -1,7 +1,7 @@
 ---
 Title: My new Scale Models gallery
 Date: 2018-02-01
-Tags: [Golang, Hugo]
+Tags: [Golang, Hugo, "Scale Models"]
 Categories: [Personal]
 Slug: models-gallery
 Url: personal/models-gallery
